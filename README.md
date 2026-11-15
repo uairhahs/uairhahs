@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/aws-badge.svg" alt="AWS">
+  <img src="https://ik.imagekit.io/oy7bx55un/aws-badge.svg?tr=orig-true" alt="AWS">
   <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake">
   <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark">
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
