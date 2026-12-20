@@ -21,7 +21,6 @@
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
 </p>
 
@@ -41,7 +40,7 @@
 | [**kyo-mcp**](https://github.com/uairhahs/kyo-mcp) | Knowledge graph MCP server for AI agents, backed by plain Open Knowledge Format (OKF v0.3) markdown files and SQLite | Python |
 | [**MosaicShell**](https://github.com/uairhahs/MosaicShell) | Modular desktop shell for Windows and Linux (KDE Plasma and GNOME) with live-configured modules and widgets | C# |
 | [**SyncLens**](https://github.com/uairhahs/SyncLens) | Unofficial Qt 6 desktop wrapper for the Resilio Sync WebUI on Linux, with multi-instance support, tray health and themes | C++, Qt |
-| [**Grout**](https://github.com/uairhahs/Grout) | Browser extension streaming live media metadata and YouTube Music like/dislike state into MosaicShell | JavaScript, TypeScript |
+| [**Grout**](https://github.com/uairhahs/Grout) | Browser extension streaming live media metadata and YouTube Music like/dislike state into MosaicShell | TypeScript |
 | [**Bifocal**](https://github.com/uairhahs/bifocal) | Switch a docked laptop between its panel, an external monitor or both on KDE Plasma 6 | Shell, QML |
 | [**glochidia**](https://github.com/uairhahs/glochidia) | x86_64 musl compiler factory for statically linked binaries on read-only root filesystems | Rust, Shell |
 | [**rEFInd-rectilinear**](https://github.com/uairhahs/rEFInd-rectilinear) | Minimal rEFInd and Chasm theme with Material 3 dynamic colours generated from the wallpaper | Shell |
