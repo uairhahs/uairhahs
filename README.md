@@ -43,7 +43,7 @@
 | [**Grout**](https://github.com/uairhahs/Grout) | Browser extension streaming live media metadata and YouTube Music like/dislike state into MosaicShell | TypeScript |
 | [**Bifocal**](https://github.com/uairhahs/bifocal) | Switch a docked laptop between its panel, an external monitor or both on KDE Plasma 6 | Shell, QML |
 | [**glochidia**](https://github.com/uairhahs/glochidia) | x86_64 musl compiler factory for statically linked binaries on read-only root filesystems | Rust, Shell |
-| [**rEFInd-rectilinear**](https://github.com/uairhahs/rEFInd-rectilinear) | Minimal rEFInd and Chasm theme with Material 3 dynamic colours generated from the wallpaper | Shell |
+| [**chasm-rectilinear**](https://github.com/uairhahs/chasm-rectilinear) | Minimal Chasm and rEFInd theme: fine outline icons on light through glass | Shell |
 
 ## Homelab
 
