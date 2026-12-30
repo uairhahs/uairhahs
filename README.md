@@ -18,7 +18,6 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
@@ -39,7 +38,7 @@
 | [**Chasm**](https://github.com/uairhahs/chasm) | Memory-safe UEFI and BIOS boot manager that reads rEFInd/RefindPlus configs and themes, with a NixOS module and btrfs snapshot booting | Rust, Nix |
 | [**kyo-mcp**](https://github.com/uairhahs/kyo-mcp) | Knowledge graph MCP server for AI agents, backed by plain Open Knowledge Format (OKF v0.3) markdown files and SQLite | Python |
 | [**MosaicShell**](https://github.com/uairhahs/MosaicShell) | Modular desktop shell for Windows and Linux (KDE Plasma and GNOME) with live-configured modules and widgets | C# |
-| [**SyncLens**](https://github.com/uairhahs/SyncLens) | Unofficial Qt 6 desktop wrapper for the Resilio Sync WebUI on Linux, with multi-instance support, tray health and themes | C++, Qt |
+| [**SyncLens**](https://github.com/uairhahs/SyncLens) | Unofficial Qt 6 desktop wrapper for the Resilio Sync WebUI on Linux, with multi-instance support, tray health and themes | Rust, Qt |
 | [**Grout**](https://github.com/uairhahs/Grout) | Browser extension streaming live media metadata and YouTube Music like/dislike state into MosaicShell | TypeScript |
 | [**Bifocal**](https://github.com/uairhahs/bifocal) | Switch a docked laptop between its panel, an external monitor or both on KDE Plasma 6 | Shell, QML |
 | [**glochidia**](https://github.com/uairhahs/glochidia) | x86_64 musl compiler factory for statically linked binaries on read-only root filesystems | Rust, Shell |
