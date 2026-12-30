@@ -27,7 +27,7 @@
 
 ## About me
 
-- By day I work on data platforms, pipelines and cloud infrastructure (AWS, Snowflake, Apache Spark, Python, SQL).
+- By day I work on data platforms, pipelines and cloud infrastructure (AWS, Snowflake, Apache Spark, Python, SQL), and increasingly on AI readiness consulting and training.
 - After hours I build the tools I wish already existed, from Linux and Windows desktop utilities to UEFI boot managers.
 - Recently focused on agent tooling (MCP servers and plain-file knowledge graphs), local AI inference and Rust systems work.
 
