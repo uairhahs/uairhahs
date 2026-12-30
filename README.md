@@ -2,7 +2,7 @@
 
 <p align="center">
   <i>I want it, I make it.</i><br>
-  Data and DevOps engineer with a backend focus, based in London.
+  AI, Data and DevOps engineer with a backend focus, based in London.
 </p>
 
 <p align="center">
